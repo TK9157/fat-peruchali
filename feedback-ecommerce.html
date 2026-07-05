@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - Fat Rat Enterprises</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="ecom-theme">
+    <div class="site-header" role="banner">
+        <div class="site-header-inner">FAT RAT ENTERPRISES</div>
+        <a href="index.html" class="header-home-btn" aria-label="Go to Home">Home</a>
+    </div>
+    <div class="background">
+        <div class="floating-blob blob-1"></div>
+        <div class="floating-blob blob-2"></div>
+        <div class="floating-blob blob-3"></div>
+        <div class="floating-blob blob-4"></div>
+        <div class="floating-blob blob-5"></div>
+    </div>
+
+    <div class="cursor-follower"></div>
+
+    <div class="container">
+        <div class="content">
+            <p style="color:rgba(7,32,58,0.9);font-weight:700;font-size:1.05rem;">We appreciate you taking a moment to share feedback with FAT RAT ENTERPRISES. Your responses help us improve products, delivery, and customer support.</p>
+            <p style="color:rgba(7,32,58,0.85);max-width:760px;margin:10px auto 0;">Please include useful details such as order number, which product or page you used, what went well, and what we can improve. Expect a response within 2 business days for issues requiring follow-up.</p>
+
+            <div class="card" style="max-width:760px;margin:28px auto;padding:28px;backdrop-filter: blur(8px);">
+                <div class="blue-rect static-heading" style="position:static;margin-bottom:12px;background:linear-gradient(90deg,#ffcad4,#c7fff3);text-align:center;">
+                    <h1 style="color:#07203a;margin:8px 0;">Feedback</h1>
+                </div>
+                <form id="ecom-feedback-form" class="feedback-form">
+                    <div class="form-row">
+                        <label for="cust-name">Full name</label>
+                        <input id="cust-name" name="name" type="text" placeholder="Jane Doe" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="cust-email">Email</label>
+                        <input id="cust-email" name="email" type="email" placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="order-id">Order ID (optional)</label>
+                        <input id="order-id" name="orderId" type="text" placeholder="#12345">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="satisfaction">Satisfaction</label>
+                        <div class="star-rating" data-input-name="rating" role="radiogroup" aria-label="Satisfaction rating">
+                            <button type="button" class="star" data-value="1" aria-label="1 star" role="radio">★</button>
+                            <button type="button" class="star" data-value="2" aria-label="2 stars" role="radio">★</button>
+                            <button type="button" class="star" data-value="3" aria-label="3 stars" role="radio">★</button>
+                            <button type="button" class="star" data-value="4" aria-label="4 stars" role="radio">★</button>
+                            <button type="button" class="star" data-value="5" aria-label="5 stars" role="radio">★</button>
+                        </div>
+                        <input type="hidden" name="rating" value="5">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="ecom-message">How can we improve?</label>
+                        <textarea id="ecom-message" name="message" rows="6" placeholder="Tell us what happened..." required></textarea>
+                    </div>
+
+                    <div style="display:flex;gap:12px;justify-content:center;margin-top:14px;">
+                        <button class="btn" type="submit">Send Feedback</button>
+                        <a href="index.html" class="btn btn-secondary btn-home">Home</a>
+                    </div>
+                </form>
+            </div>
+
+            <section class="comments" aria-labelledby="comments-heading">
+                <h2 id="comments-heading" style="text-align:center;margin-top:18px;color:rgba(7,32,58,0.9);">Comments</h2>
+                <div class="comment-form">
+                    <input type="text" id="comment-name" placeholder="Your name (optional)">
+                    <textarea id="comment-text" rows="3" placeholder="Write a comment..."></textarea>
+                    <div style="text-align:center;margin-top:8px;"><button id="comment-submit" class="btn">Add Comment</button></div>
+                </div>
+
+                <div id="comments-list" class="comments-list" aria-live="polite" style="margin-top:18px;">
+                    <!-- comments will be inserted here -->
+                </div>
+            </section>
+
+            <div class="info-block" role="contentinfo">
+                <p style="margin:8px 0 0;"><strong>Privacy:</strong> We treat your information confidentially and only use it to improve our service. We will not sell your personal details.</p>
+                <p style="margin:8px 0 0;"><strong>Need faster help?</strong> Email us at <a href="mailto:support@fatratenterprises.com">support@fatratenterprises.com</a> or call <strong>+1 (555) 123-4567</strong>.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="brand-name">FAT RAT ENTERPRISES</div>
+                <p class="brand-tag">Quality products — honest service</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="feedback-ecommerce.html">Feedback</a>
+                <a href="#">Careers</a>
+                <a href="#">Privacy</a>
+            </nav>
+
+            <div class="footer-contact">
+                <p>Email: <a href="mailto:support@fatratenterprises.com">support@fatratenterprises.com</a></p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p class="copyright">© FAT RAT ENTERPRISES <span id="current-year"></span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
